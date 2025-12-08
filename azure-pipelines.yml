@@ -7,7 +7,7 @@ trigger:
 - none
 
 pool:
-  studyagent11
+  renu
 
 steps:
 - script: echo Hello, world!
