@@ -7,7 +7,7 @@ trigger:
 - none
 
 pool:
-  renu
+ Default
 
 steps:
 - script: echo Hello, world!
